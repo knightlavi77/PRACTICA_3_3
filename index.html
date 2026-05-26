@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 3 - 1</title>
+    <link rel="stylesheet" href="estilos_login.css">
+</head>
+<body>
+    <div id="contenedor">
+        <header> 
+            <h1>Bienvenido a mi sitio Retrogame</h1>
+            <h2>Jugando con nostalgia</h2>
+        </header>
+        
+        <main>
+            <div class="tarjetas">
+                <div class="fichas"><img src="./imagenes/monkey1.jpg" alt="">
+                </div>
+                <div class="fichas"><img src="./imagenes/monkey2.jpg" alt="">
+                </div>
+                <div class="fichas"><img src="./imagenes/monkey3.jpg" alt="">
+            </div>
+        </main>
+        
+        <footer>
+            <h3> Registra tu inicio para ingresar al sitio</h3>
+           <label for="nombre"> NOMBRE</label>
+           <input type="text" name="nombre" id="nombre">
+           <br>
+            <br>
+            <label for="edad">EDAD</label>
+            <input type="number" name="edad" id="edad">
+           <label for="correo">INGRESA TU CORREO</label>
+           <input type="text" name="correo" id="correo">
+           <br>
+            <br>
+            <button onclick="enviardatos()">Registrar</button>
+        </footer>
+    </div>
+    
+</body>
+<script src="instrucciones.js"></script>
+
+</html>

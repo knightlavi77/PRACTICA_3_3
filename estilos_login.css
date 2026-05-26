@@ -1,0 +1,97 @@
+#contenedor{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: auto 1fr auto;
+
+    grid-template-areas: 
+    "header header header" 
+    "main main main"
+    "footer footer footer";
+}
+
+header{
+    grid-area: header;
+    color: white;
+    background-color: navy;
+    font: size 30px;
+    font-family: Tahoma, Verdana, sans-serif;
+    
+}
+
+header h1{
+    display: flexbox;
+    align-content: center;
+}
+
+
+main{
+    
+    grid-area: main;
+    background-color: blue;
+}
+ /* Tarjetas (Flexbox) */
+.tarjetas{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.fichas{
+    
+    background-color: white;
+    padding:20px;
+    border:1px solid #ccc;
+    flex:1;
+    text-align:center;
+} 
+
+
+footer{
+    
+    grid-area: footer;
+    background-color: navy;
+    color: white;
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+img{
+    width: 40%;
+    height: fit-content;
+
+}
+
+p{
+    color: navy;
+    text-align: justify;
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+/* ===================== */
+/* 📱 DISEÑO RESPONSIVO */
+/* ===================== */
+
+@media (max-width:768px){
+
+
+
+
+/* Grid a una columna */
+#contenedor{
+grid-template-columns:1fr;
+grid-template-rows: auto auto auto ;
+grid-template-areas: 
+"header"
+"main"
+"footer";
+}
+
+/* Tarjetas en columna */
+.tarjetas{
+flex-direction:column;
+}
+
+/* Ajuste de texto */
+header h1{
+font-size:20px;
+}
+}

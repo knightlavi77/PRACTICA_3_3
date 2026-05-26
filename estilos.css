@@ -1,0 +1,139 @@
+#contenedor{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: auto 1fr auto;
+
+    grid-template-areas: 
+    "header header header" 
+    "nav nav nav"
+    "main main aside"
+    "footer footer footer";
+}
+
+header{
+    grid-area: header;
+    color: white;
+    background-color: navy;
+    text-align: center;
+    font-size:larger;
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+
+
+nav {
+    grid-area: nav;
+    background-color: navy;
+    text-align: right;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: large;
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+main{
+    
+    grid-area: main;
+    background-color: blue;
+    
+}
+ /* Tarjetas (Flexbox) */
+.tarjetas{
+    display:flex;
+    gap:10px;
+    margin-top:8%;
+    margin-bottom: 8%;
+}
+
+.tarjetas_comp{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+
+}
+
+
+.fichas{
+    
+    background-color: white;
+    padding:20px;
+    border:1px solid #ccc;
+    flex:1;
+    text-align:center;
+    border-radius: 10px;
+} 
+
+.fichas_comp{
+    margin: 10px;
+    background-color: white;
+    padding:20px;
+    border:1px solid #ccc;
+    flex:1;
+    text-align:center;
+    border-radius: 10px;
+} 
+
+aside{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    grid-area: aside;
+    background-color: rgb(204, 27, 27);
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    grid-area: footer;
+    background-color: green;
+}
+img{
+    width: 25%;
+    height: fit-content;
+
+}
+
+p{
+    color: navy;
+    text-align: justify;
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+/* ===================== */
+/* 📱 DISEÑO RESPONSIVO */
+/* ===================== */
+
+@media (max-width:768px){
+
+/* Menú vertical */
+.nav{
+flex-direction:column;
+align-items:center;
+}
+
+/* Grid a una columna */
+#contenedor{
+grid-template-columns:1fr;
+grid-template-rows: auto auto auto auto auto;
+grid-template-areas: 
+"header"
+"nav"
+"main"
+"aside"
+"footer";
+}
+
+/* Tarjetas en columna */
+.tarjetas{
+flex-direction:column;
+}
+
+/* Ajuste de texto */
+header h1{
+font-size:20px;
+}
+}

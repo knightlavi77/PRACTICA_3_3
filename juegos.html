@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 3 - 1</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body onload="mostrardatos()">
+    <div id="contenedor">
+        <header> 
+            <h1>Bienvenido:</h1>
+            <h2 id="resultado"></h2>
+        </header>
+        <nav>
+            <a href="">Inicio |</a>
+            <a href="">Categorias |</a>
+            <a href="">Store |</a>
+        </nav>
+        <main>
+            <div class="tarjetas">
+                <div class="fichas"><img src="./imagenes/monkey1.jpg" alt=""><p>The Secret of Monkey Island is perhaps the most popular point and 
+                    click adventure game developed by Lucasfilm Games and designed by the trio Ron Gilbert, Dave Grossman and Tim Schafer. 
+                    In Monkey Island you're the would-be pirate Guybrush Threepwood on a quest to become a fearsome pirate in the Caribbean. 
+                    Monkey Island uses one of the most friendlier interfaces for adventure games: the SCUMM engine.</p>
+                    <button onclick="conectarm1()">Jugar Monkey Island 1</button>
+                </div>
+                <div class="fichas"><img src="./imagenes/monkey2.jpg" alt=""><p>Monkey Island 2 is the second game of the Monkey Island series, 
+                    a point and click adventure game set in a world of pirates and mysterious treasures. 
+                    Monkey Island 2 utilizes a command-based SCUMM interface and a branching dialogue system.</p>
+                    <button onclick="conectarm2()">Jugar Monkey Island 2</button>
+                </div>
+                <div class="fichas"><img src="./imagenes/monkey3.jpg" alt=""><p>The Curse of Monkey Island is the third installment in the iconic Monkey Island 
+                    point-and-click adventure series developed by LucasArts. Released in 1997, it introduced a new visual style with hand-drawn cartoon-like animations. 
+                    This time, Guybrush accidentally curses his beloved, Elaine Marley, by giving her a cursed engagement ring that turns her into a gold statue..</p>
+                    <button onclick="conectarm3()">Jugar Monkey Island 3</button>
+            </div>
+        </main>
+        <aside>
+            <div class="tarjetas_comp">
+                <div class="fichas_comp"><h3>The 7th Guest</h3><p>The 7th Guest is one of those games that defined the early CD-ROM era....</p></div>
+                <div class="fichas_comp"><h3>Age of Empires</h3><p>Released in 1997, Age of Empires is what happens when ancient history gets drunk and decides to party...</p></div>
+            </div>
+        </aside>
+        <footer>
+            <h4> Retrogame</h4> <p>Todos los derechos reservados © 2026</p>
+        </footer>
+    </div>
+    
+</body>
+<script src="instrucciones.js"></script>
+</html>
